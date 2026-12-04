@@ -1,3 +1,4 @@
+package CommandDP;
 public class LightOffCommand implements Command{
     private final Light light;
 

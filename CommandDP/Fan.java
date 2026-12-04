@@ -1,3 +1,4 @@
+package CommandDP;
 public class Fan {
 
     public void turnOn() {

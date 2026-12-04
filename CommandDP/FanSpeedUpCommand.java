@@ -1,3 +1,4 @@
+package CommandDP;
 public class FanSpeedUpCommand implements Command {
 
     private final Fan fan;

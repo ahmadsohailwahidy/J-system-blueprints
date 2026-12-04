@@ -1,3 +1,4 @@
+package CommandDP;
 public class LightOnCommand implements Command {
 
     private final Light light;

@@ -1,3 +1,4 @@
+package CommandDP;
 public class FanOffCommand implements Command {
 
     private final Fan fan;
