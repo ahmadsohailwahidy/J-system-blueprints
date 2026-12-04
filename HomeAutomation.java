@@ -5,12 +5,20 @@ public class HomeAutomation {
         Light light = new Light();
         Fan fan = new Fan();
 
-        RemoteControl remote = new RemoteControl(light, fan);
+        RemoteControl remote = new RemoteControl();
 
-        remote.pressButton("Light", "ON");
-        remote.pressButton("Fan", "ON");
-        remote.pressButton("Fan", "SPEED_UP");
-        remote.pressButton("AC", "ON");
-        remote.pressButton("Light", "DIM");
+        Command on = new LightOnCommand(light);
+
+        remote.setCommand(on);
+        remote.pressButton();
+        remote.setCommand(new FanOnCommand(fan));
+        remote.pressButton();
+        remote.setCommand(new FanSpeedUpCommand(fan));
+        remote.pressButton();
+        remote.setCommand(new LightOffCommand(light));
+        remote.pressButton();
+        remote.setCommand(new FanOffCommand(fan));
+        remote.pressButton();
+
     }
 }
